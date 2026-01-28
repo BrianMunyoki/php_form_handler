@@ -11,10 +11,9 @@
             <label for="firstname" >Firstname?</label> 
             <input id="Firstname" type="text" name="firstname" placeholder="Firstname...">
             <label for ="lastname">Lastname?</label>
-            <input id="lastname" type="text" name="lastname" placeholder="lastname..."></input>
-            <input id="lastname" type="lastname" placeholder="Lastname...">
+            <input id="lastname" type="lastname" name="lastname"placeholder="Lastname..."></input>
             <label for="favouritepet">favourite pet?</label>
-            <select id="favouritepet" name=Favouritepet>
+            <select id="favouritepet" name="favouritepet">
                 <option value="none">None</option>
                 <option value="dog">Dog</option>
                 <option value="cat">Cat</option>
